@@ -1,0 +1,688 @@
+Radicale CalDAV Export] Retrying PUT for "Mechanik II" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/5e2bd243-5e15-4b4e-b5ff-fef703c66f5b.ics
+[Radicale CalDAV] >>> SYNC FAILED with error: fetch failed
+
+[API Sync Endpoint ERROR] Calendar 8e6feeeb-0d4e-4f1f-89a9-7d5f65294aff: fetch failed
+
+================================================================
+[Radicale CalDAV] >>> SYNC INITIATED for Calendar: "Stundenplan" (ID: 8e6feeeb-0d4e-4f1f-89a9-7d5f65294aff)
+[Radicale CalDAV] Configured URL: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/
+[Radicale CalDAV] Mode: both
+[Radicale CalDAV] Auth: User "tobi" (Password set: true)
+================================================================
+[Radicale CalDAV] Checking collection structure at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/
+[Radicale CalDAV] PROPFIND http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/ -> HTTP 207 Multi-Status
+[Radicale CalDAV] Discovered 79 WebDAV resource(s): [
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/ (CALENDAR "Stundenplan")',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674307.R860.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R356.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R578.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R738.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673877.R988.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R415.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673435.R871.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673602.R977.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R652.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R149.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674274.R984.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562442.R698.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562444.R851.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R83.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674481.R420.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R223.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562444.R911.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1795527715.R322.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R512.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674591.R508.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R300.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562445.R688.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R827.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673360.R991.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R570.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R348.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673969.R539.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673783.R343.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562441.R186.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R938.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673821.R791.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674610.R264.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R531.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673381.R657.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562442.R884.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562438.R202.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673487.R861.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673543.R24.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1795528348.R665.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674501.R782.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R662.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562445.R630.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R547.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562445.R264.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R950.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673523.R340.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562440.R859.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562444.R87.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R640.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562450.R103.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562451.R963.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562446.R591.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562438.R981.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673917.R464.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674554.R709.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562450.R377.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674524.R226.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562442.R753.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562450.R408.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562445.R235.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794241116.R436.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673987.R732.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562450.R764.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673465.R260.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562444.R349.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562438.R856.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562442.R828.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674132.R639.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674334.R247.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562445.R413.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R996.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R701.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R816.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R463.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673748.R681.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R811.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562450.R49.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674459.R31.ics (collection)'
+]
+[Radicale CalDAV] Confirmed target is directly a calendar collection: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/
+[Radicale CalDAV] STEP 1: Importing events from Radicale collection...
+[Radicale CalDAV Import] 1. GET http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/
+[Radicale CalDAV Import] GET returned HTTP 200 OK (text/calendar; charset=utf-8)
+[Radicale CalDAV Import] Direct GET returned complete .ics calendar data.
+[Radicale CalDAV] Import SUCCESS: 0 added, 19 updated (78 parsed from server).
+[Radicale CalDAV] STEP 2: Checking 78 local event(s) for export to Radicale...
+[Radicale CalDAV Export] PUT "Stochastik" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/d4115a9e-032a-4130-b4a3-d090edfa5797.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674307.R860.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Stochastik" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674307.R860.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Stochastik".
+[Radicale CalDAV Export] PUT "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-b81ea472a871ed96ccacd486746ab84a_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R356.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R356.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Exercises: Algorithmen und Datenstrukturen (GÜ)".
+[Radicale CalDAV Export] PUT "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-9b5555c733c13b8c54ca47c5a310d863_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R578.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R578.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Exercises: Algorithmen und Datenstrukturen (GÜ)".
+[Radicale CalDAV Export] PUT "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-5148f81416533391f08597618c0e8f86_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R738.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R738.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Exercises: Algorithmen und Datenstrukturen (GÜ)".
+[Radicale CalDAV Export] PUT "Automatentheorie" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/3cf8c96d-2523-4fb2-ab04-caeb4235d9d9.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673877.R988.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Automatentheorie" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673877.R988.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Automatentheorie".
+[Radicale CalDAV Export] PUT "Lecture: Technische Mechanik III (Dynamik) (VL+HÜ+GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-0071c6a0e5269a2a743350ece265807f_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R415.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Lecture: Technische Mechanik III (Dynamik) (VL+HÜ+GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R415.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Lecture: Technische Mechanik III (Dynamik) (VL+HÜ+GÜ)".
+[Radicale CalDAV Export] PUT "ET II" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/b0e2726b-1ae2-4721-b1da-faacaf3041da.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673435.R871.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "ET II" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673435.R871.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "ET II".
+[Radicale CalDAV Export] PUT "Algorithmen & Datenstrukturen" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/a46e0645-7e32-4056-919e-a597ac689823.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673602.R977.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Algorithmen & Datenstrukturen" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673602.R977.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Algorithmen & Datenstrukturen".
+[Radicale CalDAV Export] PUT "Integrierte Vorlesung: Repetitorium Mathematik II" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-3ec47f0ac7c666e81c91725fc839aa8e_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R652.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Integrierte Vorlesung: Repetitorium Mathematik II" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R652.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Integrierte Vorlesung: Repetitorium Mathematik II".
+[Radicale CalDAV Export] PUT "PBL -Projekt-/problembasierte Lehrveranstaltung: CAD Einführungspraktikum (PBL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-2153cc2c376af7d900d20d81b7f43044_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R149.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "PBL -Projekt-/problembasierte Lehrveranstaltung: CAD Einführungspraktikum (PBL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R149.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "PBL -Projekt-/problembasierte Lehrveranstaltung: CAD Einführungspraktikum (PBL)".
+[Radicale CalDAV Export] PUT "numerische Mathematik" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/44969082-89b0-41ed-8c7e-1ab3d43d18d8.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674274.R984.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "numerische Mathematik" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674274.R984.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "numerische Mathematik".
+[Radicale CalDAV Export] PUT "PBL -Projekt-/problembasierte Lehrveranstaltung: [DE] Wissenschaftlicher Diskurs - Forschung sicher präsentieren und diskutieren [BA] - 1. Parallelgruppe" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-b6ebab7f0df9ca96353d7e717cbd7000_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562442.R698.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "PBL -Projekt-/problembasierte Lehrveranstaltung: [DE] Wissenschaftlicher Diskurs - Forschung sicher präsentieren und diskutieren [BA] - 1. Parallelgruppe" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562442.R698.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "PBL -Projekt-/problembasierte Lehrveranstaltung: [DE] Wissenschaftlicher Diskurs - Forschung sicher präsentieren und diskutieren [BA] - 1. Parallelgruppe".
+[Radicale CalDAV Export] PUT "Lecture: Technische Mechanik III (Dynamik) (VL+HÜ+GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-54c84cd59b3f21aa47c306c387f91f1e_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562444.R851.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Lecture: Technische Mechanik III (Dynamik) (VL+HÜ+GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562444.R851.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Lecture: Technische Mechanik III (Dynamik) (VL+HÜ+GÜ)".
+[Radicale CalDAV Export] PUT "PBL -Projekt-/problembasierte Lehrveranstaltung: CAD Einführungspraktikum (PBL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-b4c6944e27b47d67b5f7fa6450f41039_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R83.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "PBL -Projekt-/problembasierte Lehrveranstaltung: CAD Einführungspraktikum (PBL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R83.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "PBL -Projekt-/problembasierte Lehrveranstaltung: CAD Einführungspraktikum (PBL)".
+[Radicale CalDAV Export] PUT "Mathe III" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/ce0f021e-33bd-4221-b274-abfbc443091f.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674481.R420.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Mathe III" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674481.R420.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Mathe III".
+[Radicale CalDAV Export] PUT "Lecture: Datenbanken" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-7fdfcb2a6d859c73a742471ec190a3cc_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R223.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Lecture: Datenbanken" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R223.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Lecture: Datenbanken".
+[Radicale CalDAV Export] PUT "Lecture: Mathematics for Machine Learning (VL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-497e5186bf66e3f96950709c27ef9e72_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562444.R911.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Lecture: Mathematics for Machine Learning (VL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562444.R911.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Lecture: Mathematics for Machine Learning (VL)".
+[Radicale CalDAV Export] PUT "diversity day" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/a4a64720-2c07-4b6a-a32a-2d0ee9d6d24d.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1795527715.R322.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "diversity day" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1795527715.R322.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "diversity day".
+[Radicale CalDAV Export] PUT "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-153a61569bb77ab0d37c8edd3e1559a2_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R512.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R512.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Exercises: Algorithmen und Datenstrukturen (GÜ)".
+[Radicale CalDAV Export] PUT "Mechanik II" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/5e2bd243-5e15-4b4e-b5ff-fef703c66f5b.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674591.R508.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Mechanik II" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674591.R508.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Mechanik II".
+[Radicale CalDAV Export] PUT "Lecture: Algorithmen und Datenstrukturen (VL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-9f9980f4b27ad764665370bd0ab6c99f_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R300.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Lecture: Algorithmen und Datenstrukturen (VL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R300.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Lecture: Algorithmen und Datenstrukturen (VL)".
+[Radicale CalDAV Export] PUT "Lecture: Grundlagen der Betriebswirtschaftslehre (VL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-2eb4685b143cfab793ff8f868a69f3a9_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562445.R688.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Lecture: Grundlagen der Betriebswirtschaftslehre (VL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562445.R688.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Lecture: Grundlagen der Betriebswirtschaftslehre (VL)".
+[Radicale CalDAV Export] PUT "Lecture: Algorithmen und Datenstrukturen (VL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-6b4c4973ce1883b766ff3fe2cd010744_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R827.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Lecture: Algorithmen und Datenstrukturen (VL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R827.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Lecture: Algorithmen und Datenstrukturen (VL)".
+[Radicale CalDAV Export] PUT "Mathe II" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/cbfeefc3-98ed-4c7a-8e75-68454bb69662.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673360.R991.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Mathe II" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673360.R991.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Mathe II".
+[Radicale CalDAV Export] PUT "Lecture: Algorithmen und Datenstrukturen (VL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-bc5c030d245a08fa7997febfa6268832_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R570.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Lecture: Algorithmen und Datenstrukturen (VL)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R570.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Lecture: Algorithmen und Datenstrukturen (VL)".
+[Radicale CalDAV Export] PUT "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-b034e2c203889375cee1cf3e038d5443_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R348.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R348.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Exercises: Algorithmen und Datenstrukturen (GÜ)".
+[Radicale CalDAV Export] PUT "Datenbanken" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/e82b9fbd-f601-41d7-83db-c942723bbcb7.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673969.R539.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Datenbanken" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673969.R539.ics
+[Radicale CalDAV] >>> SYNC FAILED with error: fetch failed
+
+[API Sync Endpoint ERROR] Calendar 8e6feeeb-0d4e-4f1f-89a9-7d5f65294aff: fetch failed
+
+================================================================
+[Radicale CalDAV] >>> SYNC INITIATED for Calendar: "Events" (ID: 451aa2a8-6b96-4fe1-9471-1d556705e899)
+[Radicale CalDAV] Configured URL: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Mode: both
+[Radicale CalDAV] Auth: User "tobi" (Password set: true)
+================================================================
+[Radicale CalDAV] Checking collection structure at: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Note during URL resolution: fetch failed
+[Radicale CalDAV] STEP 1: Importing events from Radicale collection...
+[Radicale CalDAV Import] 1. GET http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] >>> SYNC FAILED with error: fetch failed
+
+[API Sync Endpoint ERROR] Calendar 451aa2a8-6b96-4fe1-9471-1d556705e899: fetch failed
+
+================================================================
+[Radicale CalDAV] >>> SYNC INITIATED for Calendar: "Events" (ID: 451aa2a8-6b96-4fe1-9471-1d556705e899)
+[Radicale CalDAV] Configured URL: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Mode: both
+[Radicale CalDAV] Auth: User "tobi" (Password set: true)
+================================================================
+[Radicale CalDAV] Checking collection structure at: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Note during URL resolution: fetch failed
+[Radicale CalDAV] STEP 1: Importing events from Radicale collection...
+[Radicale CalDAV Import] 1. GET http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] >>> SYNC FAILED with error: fetch failed
+
+[API Sync Endpoint ERROR] Calendar 451aa2a8-6b96-4fe1-9471-1d556705e899: fetch failed
+
+================================================================
+[Radicale CalDAV] >>> SYNC INITIATED for Calendar: "Events" (ID: 451aa2a8-6b96-4fe1-9471-1d556705e899)
+[Radicale CalDAV] Configured URL: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Mode: both
+[Radicale CalDAV] Auth: User "tobi" (Password set: true)
+================================================================
+[Radicale CalDAV] Checking collection structure at: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Note during URL resolution: fetch failed
+[Radicale CalDAV] STEP 1: Importing events from Radicale collection...
+[Radicale CalDAV Import] 1. GET http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] >>> SYNC FAILED with error: fetch failed
+
+[API Sync Endpoint ERROR] Calendar 451aa2a8-6b96-4fe1-9471-1d556705e899: fetch failed
+
+================================================================
+[Radicale CalDAV] >>> SYNC INITIATED for Calendar: "Events" (ID: 451aa2a8-6b96-4fe1-9471-1d556705e899)
+[Radicale CalDAV] Configured URL: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Mode: both
+[Radicale CalDAV] Auth: User "tobi" (Password set: true)
+================================================================
+[Radicale CalDAV] Checking collection structure at: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Note during URL resolution: fetch failed
+[Radicale CalDAV] STEP 1: Importing events from Radicale collection...
+[Radicale CalDAV Import] 1. GET http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] >>> SYNC FAILED with error: fetch failed
+
+[API Sync Endpoint ERROR] Calendar 451aa2a8-6b96-4fe1-9471-1d556705e899: fetch failed
+
+================================================================
+[Radicale CalDAV] >>> SYNC INITIATED for Calendar: "Events" (ID: 451aa2a8-6b96-4fe1-9471-1d556705e899)
+[Radicale CalDAV] Configured URL: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Mode: both
+[Radicale CalDAV] Auth: User "tobi" (Password set: true)
+================================================================
+[Radicale CalDAV] Checking collection structure at: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Note during URL resolution: fetch failed
+[Radicale CalDAV] STEP 1: Importing events from Radicale collection...
+[Radicale CalDAV Import] 1. GET http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] >>> SYNC FAILED with error: fetch failed
+
+[API Sync Endpoint ERROR] Calendar 451aa2a8-6b96-4fe1-9471-1d556705e899: fetch failed
+
+================================================================
+[Radicale CalDAV] >>> SYNC INITIATED for Calendar: "Events" (ID: 451aa2a8-6b96-4fe1-9471-1d556705e899)
+[Radicale CalDAV] Configured URL: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Mode: both
+[Radicale CalDAV] Auth: User "tobi" (Password set: true)
+================================================================
+[Radicale CalDAV] Checking collection structure at: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Note during URL resolution: fetch failed
+[Radicale CalDAV] STEP 1: Importing events from Radicale collection...
+[Radicale CalDAV Import] 1. GET http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] >>> SYNC FAILED with error: fetch failed
+
+[API Sync Endpoint ERROR] Calendar 451aa2a8-6b96-4fe1-9471-1d556705e899: fetch failed
+
+================================================================
+[Radicale CalDAV] >>> SYNC INITIATED for Calendar: "Events" (ID: 451aa2a8-6b96-4fe1-9471-1d556705e899)
+[Radicale CalDAV] Configured URL: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Mode: both
+[Radicale CalDAV] Auth: User "tobi" (Password set: true)
+================================================================
+[Radicale CalDAV] Checking collection structure at: http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] Note during URL resolution: fetch failed
+[Radicale CalDAV] STEP 1: Importing events from Radicale collection...
+[Radicale CalDAV Import] 1. GET http://lab:30280/tobi/311160ef-0cce-6d6e-b807-2b8640c0a6b1/
+[Radicale CalDAV] >>> SYNC FAILED with error: fetch failed
+
+[API Sync Endpoint ERROR] Calendar 451aa2a8-6b96-4fe1-9471-1d556705e899: fetch failed
+
+================================================================
+[Radicale CalDAV] >>> SYNC INITIATED for Calendar: "Kalender" (ID: 375be6a8-92d2-43fc-9e80-79582a53475b)
+[Radicale CalDAV] Configured URL: http://lab:30280/tobi/06777da5-e93c-a100-cc12-f340290f7ee6/
+[Radicale CalDAV] Mode: both
+[Radicale CalDAV] Auth: User "tobi" (Password set: true)
+================================================================
+[Radicale CalDAV] Checking collection structure at: http://lab:30280/tobi/06777da5-e93c-a100-cc12-f340290f7ee6/
+[Radicale CalDAV] Note during URL resolution: fetch failed
+[Radicale CalDAV] STEP 1: Importing events from Radicale collection...
+[Radicale CalDAV Import] 1. GET http://lab:30280/tobi/06777da5-e93c-a100-cc12-f340290f7ee6/
+[Radicale CalDAV] >>> SYNC FAILED with error: fetch failed
+
+[API Sync Endpoint ERROR] Calendar 375be6a8-92d2-43fc-9e80-79582a53475b: fetch failed
+
+================================================================
+[Radicale CalDAV] >>> SYNC INITIATED for Calendar: "Geburtstage" (ID: 8794035d-d931-401d-9994-588d4106a341)
+[Radicale CalDAV] Configured URL: http://lab:30280/tobi/e36c2234-f5b9-9798-bcde-51eab8b0a8ac/
+[Radicale CalDAV] Mode: both
+[Radicale CalDAV] Auth: User "tobi" (Password set: true)
+================================================================
+[Radicale CalDAV] Checking collection structure at: http://lab:30280/tobi/e36c2234-f5b9-9798-bcde-51eab8b0a8ac/
+[Radicale CalDAV] Note during URL resolution: fetch failed
+[Radicale CalDAV] STEP 1: Importing events from Radicale collection...
+[Radicale CalDAV Import] 1. GET http://lab:30280/tobi/e36c2234-f5b9-9798-bcde-51eab8b0a8ac/
+[Radicale CalDAV] >>> SYNC FAILED with error: fetch failed
+
+[API Sync Endpoint ERROR] Calendar 8794035d-d931-401d-9994-588d4106a341: fetch failed
+
+================================================================
+[Radicale CalDAV] >>> SYNC INITIATED for Calendar: "Stundenplan" (ID: a057e9d3-b13e-48b8-9645-da8a2af86fb3)
+[Radicale CalDAV] Configured URL: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/
+[Radicale CalDAV] Mode: both
+[Radicale CalDAV] Auth: User "tobi" (Password set: true)
+================================================================
+[Radicale CalDAV] Checking collection structure at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/
+[Radicale CalDAV] PROPFIND http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/ -> HTTP 207 Multi-Status
+[Radicale CalDAV] Discovered 79 WebDAV resource(s): [
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/ (CALENDAR "Stundenplan")',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674307.R860.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R356.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R578.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R738.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673877.R988.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R415.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673435.R871.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673602.R977.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R652.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R149.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674274.R984.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562442.R698.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562444.R851.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R83.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674481.R420.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R223.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562444.R911.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1795527715.R322.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R512.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674591.R508.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R300.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562445.R688.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R827.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673360.R991.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R570.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R348.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673969.R539.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673783.R343.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562441.R186.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R938.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673821.R791.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674610.R264.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R531.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673381.R657.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562442.R884.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562438.R202.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673487.R861.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673543.R24.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1795528348.R665.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674501.R782.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R662.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562445.R630.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562439.R547.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562445.R264.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R950.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673523.R340.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562440.R859.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562444.R87.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R640.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562450.R103.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562451.R963.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562446.R591.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562438.R981.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673917.R464.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674554.R709.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562450.R377.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674524.R226.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562442.R753.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562450.R408.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562445.R235.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794241116.R436.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673987.R732.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562450.R764.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673465.R260.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562444.R349.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562438.R856.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562442.R828.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674132.R639.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674334.R247.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562445.R413.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R996.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R701.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R816.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R463.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673748.R681.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R811.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562450.R49.ics (collection)',
+  '/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674459.R31.ics (collection)'
+]
+[Radicale CalDAV] Confirmed target is directly a calendar collection: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/
+[Radicale CalDAV] STEP 1: Importing events from Radicale collection...
+[Radicale CalDAV Import] 1. GET http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/
+[Radicale CalDAV Import] GET returned HTTP 200 OK (text/calendar; charset=utf-8)
+[Radicale CalDAV Import] Direct GET returned complete .ics calendar data.
+[Radicale CalDAV] Import SUCCESS: 78 added, 0 updated (78 parsed from server).
+[Radicale CalDAV] STEP 2: Checking 78 local event(s) for export to Radicale...
+[Radicale CalDAV Export] PUT "Stochastik" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/d4115a9e-032a-4130-b4a3-d090edfa5797.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674307.R860.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Stochastik" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792674307.R860.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Stochastik".
+[Radicale CalDAV Export] PUT "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-b81ea472a871ed96ccacd486746ab84a_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R356.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562448.R356.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Exercises: Algorithmen und Datenstrukturen (GÜ)".
+[Radicale CalDAV Export] PUT "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-9b5555c733c13b8c54ca47c5a310d863_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R578.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R578.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Exercises: Algorithmen und Datenstrukturen (GÜ)".
+[Radicale CalDAV Export] PUT "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-5148f81416533391f08597618c0e8f86_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R738.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Exercises: Algorithmen und Datenstrukturen (GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562449.R738.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Exercises: Algorithmen und Datenstrukturen (GÜ)".
+[Radicale CalDAV Export] PUT "Automatentheorie" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/3cf8c96d-2523-4fb2-ab04-caeb4235d9d9.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673877.R988.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Automatentheorie" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1792673877.R988.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Automatentheorie".
+[Radicale CalDAV Export] PUT "Lecture: Technische Mechanik III (Dynamik) (VL+HÜ+GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/Stud.IP-SEM-0071c6a0e5269a2a743350ece265807f_e-learning.tuhh.de.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Found existing remote resource for UID at: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R415.ics. Updating in place.
+[Radicale CalDAV Export] Retrying PUT for "Lecture: Technische Mechanik III (Dynamik) (VL+HÜ+GÜ)" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/1794562447.R415.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 204 No Content
+[Radicale CalDAV Export] Successfully exported "Lecture: Technische Mechanik III (Dynamik) (VL+HÜ+GÜ)".
+[Radicale CalDAV Export] PUT "ET II" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/b0e2726b-1ae2-4721-b1da-faacaf3041da.ics
+[Radicale CalDAV Export] PUT response: HTTP 409 Conflict
+[Radicale CalDAV Export] Initial PUT returned HTTP 409. Server message:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+[Radicale CalDAV Export] Resolving potential UID conflict on server...
+[Radicale CalDAV Export] Conflict resolution check notice: [TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND lab
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'lab'
+  }
+}
+[Radicale CalDAV Export] Retrying PUT for "ET II" -> http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/b0e2726b-1ae2-4721-b1da-faacaf3041da.ics
+[Radicale CalDAV Export] Retry PUT response: HTTP 409 Conflict
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[Radicale CalDAV ERROR] PUT FAILED!
+Target Resource URL: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/b0e2726b-1ae2-4721-b1da-faacaf3041da.ics
+Target Collection:   http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/
+HTTP Status:         409 Conflict
+Radicale Error Body:
+<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+[Radicale CalDAV] >>> SYNC FAILED with error: Radicale PUT failed with HTTP 409 Conflict. Server response: "<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>". Target was: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/b0e2726b-1ae2-4721-b1da-faacaf3041da.ics. Please ensure your URL ends with an existing calendar collection path (e.g. http://host:5232/username/calendar-id/). In Radicale's web interface, click on your calendar to copy its exact URL.
+
+[API Sync Endpoint ERROR] Calendar a057e9d3-b13e-48b8-9645-da8a2af86fb3: Radicale PUT failed with HTTP 409 Conflict. Server response: "<?xml version='1.0' encoding='utf-8'?>
+<error xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><C:no-uid-conflict /></error>". Target was: http://lab:30280/tobi/1d66848c-2624-b7be-7d37-d7f9ab52bb85/b0e2726b-1ae2-4721-b1da-faacaf3041da.ics. Please ensure your URL ends with an existing calendar collection path (e.g. http://host:5232/username/calendar-id/). In Radicale's web interface, click on your calendar to copy its exact URL.

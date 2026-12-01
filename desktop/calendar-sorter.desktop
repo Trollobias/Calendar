@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Calendar Sorter
+Comment=Local-first event swiper, tiered calendar, and briefing engine
+Exec=bash -c "cd $(dirname %k)/.. && ./desktop/run-linux.sh"
+Icon=calendar-sorter
+Terminal=false
+Type=Application
+Categories=Office;Calendar;Utility;
+StartupWMClass=Calendar Sorter

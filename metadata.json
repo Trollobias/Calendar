@@ -1,0 +1,8 @@
+{
+  "name": "Calendar Filler & Sorter",
+  "description": "Local-first 3-tab PWA with weekly event scraping, Option C preference ranking, tiered calendar visibility, morning briefings, and home Wi-Fi 2-way sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
